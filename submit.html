@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorHub - Submit Recipe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">FlavorHub</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="recipe.html">Recipes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="submit.html" class="active">Submit Recipe</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main class="container">
+    <div class="form-wrapper">
+        <h1>Submit Your Recipe</h1>
+        
+        <form class="custom-form">
+            <div class="form-group">
+                <label>Your Name:</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address:</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Recipe Name:</label>
+                <input type="text" placeholder="e.g. Creamy Tuscan Pasta" required>
+            </div>
+
+            <div class="form-group">
+                <label>Category:</label>
+                <select>
+                    <option>Dessert</option>
+                    <option>Main Course</option>
+                    <option>Vegetarian</option>
+                    <option>Drinks</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Ingredients:</label>
+                <textarea rows="5" placeholder="List your ingredients here..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Instructions:</label>
+                <textarea rows="5" placeholder="Step-by-step instructions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Submit Recipe</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 FlavorHub. Made with love for food.</p>
+</footer>
+
+</body>
+</html>
